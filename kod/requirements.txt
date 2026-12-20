@@ -1,0 +1,3 @@
+# MBP 207 - Beslenme Yardımcısı ve Boy Kilo İndeksi
+# Bu proje yalnızca Python standart kütüphanelerini (tkinter, sqlite3, datetime) kullanır.
+# Ek bir harici paket (pip install) kurulumu gerekmez.
